@@ -54,6 +54,14 @@ Serve para as configurações, notas e categorias ficarem iguais em todos os apa
 
 O plano grátis do Upstash (256 MB e 500 mil comandos/mês) sobra para uso pessoal. Só há cobrança se você cadastrar um cartão e mudar de plano.
 
+## 5. Biometria (opcional, precisa do passo 4)
+
+1. Abra o app **no celular**, entre com a senha e vá em **⚙ → Biometria → Ativar biometria neste aparelho**.
+2. Confirme com a digital ou o rosto.
+3. Escolha depois de quanto tempo com o app fechado ele pede de novo (de 1 minuto a 7 dias).
+
+A partir daí, o app abre pedindo a biometria. A senha continua como reserva, em "Entrar com senha". Se trocar de celular, ative de novo no aparelho novo e remova o antigo na mesma tela.
+
 ## Rodar no computador (opcional)
 
 ```bash
